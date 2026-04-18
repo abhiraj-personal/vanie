@@ -1,0 +1,337 @@
+Here's the **FIXED version** with **"I AM SORRY VANIEE"** heading and **FULLY SCROLLABLE** 100+ languages! ✅
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I AM SORRY VANIEE ❤️</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIxMDAwIiB2aWV3Qm94PSIwIDAgMTAwMCAxMDAwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8ZGVmcz4KPHJhZGlhbEdyYWRpZW50IGlkPSJhIiBjeD0iNTAlIiBjeT0iNTAlIiByPSI1MCUiPgo8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjZmY5ZmYzIi8+CjxzdG9wIG9mZnNldD0iNTAlIiBzdG9wLWNvbG9yPSIjZmY2YjZiIi8+CjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI2ZlY2E1NyIvPgo8L3JhZGlhbEdyYWRpZW50Pgo8L2RlZnM+CjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9InVybCgjYSkiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMjAwIiByPSIzMCIgZmlsbD0iI2ZmNjliNCIgb3BhY2l0eT0iMC42Ii8+CjxjaXJjbGUgY3g9IjgwMCIgY3k9IjMwMCIgcj0iMjUiIGZpbGw9IiNmZWNhNTciIG9wYWNpdHk9IjAuNSIvPgo8Y2lyY2xlIGN4PSIxNTAiIGN5PSI3MDAiIHI9IjM1IiBmaWxsPSIjNDhkYmZiIiBvcGFjaXR5PSIwLjciLz4KPGNpcmNsZSBjeD0iOTAwIiBjeT0iODAwIiByPSIyMCIgZmlsbD0iI2ZmOWZmMyIgb3BhY2l0eT0iMC42Ii8+Cjwvc3ZnPg=='),
+            linear-gradient(-45deg, #ff6b6b, #feca57, #48dbfb, #ff9ff3);
+            background-size: cover, 400% 400%, 400% 400%;
+            background-position: center, 0% 50%, 0% 50%;
+            animation: gradientShift 15s ease infinite;
+            min-height: 200vh; /* Made taller for scrolling */
+            overflow-x: hidden;
+            padding: 2rem 1rem;
+            position: relative;
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: center, 0% 50%, 0% 50%; }
+            50% { background-position: center, 100% 50%, 100% 50%; }
+            100% { background-position: center, 0% 50%, 0% 50%; }
+        }
+
+        .hearts {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 5;
+            top: 0;
+            left: 0;
+        }
+
+        .heart {
+            position: absolute;
+            font-size: 25px;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); opacity: 1; }
+            50% { transform: translateY(-30px) rotate(180deg); opacity: 0.8; }
+        }
+
+        .main-section {
+            text-align: center;
+            z-index: 10;
+            position: relative;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .sorry-word {
+            font-family: 'Dancing Script', cursive;
+            font-size: clamp(4rem, 12vw, 14rem);
+            font-weight: 700;
+            margin-bottom: 2rem;
+            background: linear-gradient(45deg, #fff, #ff9ff3, #ff6b6b, #feca57);
+            background-size: 400% 400%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: textGlow 3s ease-in-out infinite alternate, textShake 0.6s ease-in-out infinite;
+            text-shadow: 0 0 50px rgba(255,255,255,0.9);
+            line-height: 0.9;
+        }
+
+        @keyframes textGlow {
+            0% { filter: drop-shadow(0 0 30px rgba(255,255,255,0.8)); }
+            100% { filter: drop-shadow(0 0 60px rgba(255,107,107,1)); }
+        }
+
+        @keyframes textShake {
+            0%, 100% { transform: rotate(-2deg); }
+            25% { transform: rotate(2deg); }
+            75% { transform: rotate(-1deg); }
+        }
+
+        .scroll-section {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .section-title {
+            font-family: 'Dancing Script', cursive;
+            font-size: clamp(3rem, 8vw, 6rem);
+            color: white;
+            text-align: center;
+            margin-bottom: 4rem;
+            text-shadow: 0 5px 15px rgba(0,0,0,0.7);
+            background: linear-gradient(45deg, #fff, #ff9ff3, #48dbfb);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: titlePulse 2s ease-in-out infinite;
+        }
+
+        @keyframes titlePulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .languages {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .lang-sorry {
+            background: rgba(255,255,255,0.2);
+            backdrop-filter: blur(20px);
+            border-radius: 25px;
+            padding: 2.5rem 2rem;
+            border: 3px solid rgba(255,255,255,0.4);
+            transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            animation: bounceIn 0.8s ease-out forwards;
+            opacity: 0;
+            transform: translateY(80px) scale(0.9);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .lang-sorry:nth-child(even) {
+            animation-delay: 0.1s;
+        }
+
+        .lang-sorry:hover {
+            transform: translateY(-20px) scale(1.05);
+            background: rgba(255,255,255,0.35);
+            border-color: #ff9ff3;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+        }
+
+        .lang-name {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: white;
+            margin-bottom: 1rem;
+            text-shadow: 0 3px 6px rgba(0,0,0,0.5);
+            text-align: center;
+        }
+
+        .lang-text {
+            font-size: 2.5rem;
+            font-weight: 800;
+            background: linear-gradient(45deg, #ff6b6b, #ff9ff3, #feca57);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 0 4px 8px rgba(0,0,0,0.5);
+            text-align: center;
+            margin-bottom: 0.5rem;
+        }
+
+        @keyframes bounceIn {
+            0% { opacity: 0; transform: translateY(80px) scale(0.9); }
+            60% { opacity: 1; transform: translateY(-20px) scale(1.05); }
+            100% { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        .personal-message {
+            font-size: clamp(1.5rem, 4vw, 2.2rem);
+            color: white;
+            text-shadow: 0 5px 10px rgba(0,0,0,0.7);
+            max-width: 800px;
+            line-height: 1.8;
+            margin: 3rem auto;
+            padding: 3rem 2rem;
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(20px);
+            border-radius: 30px;
+            border: 2px solid rgba(255,255,255,0.3);
+            animation: fadeInUp 2s ease-out 0.3s both;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .scroll-hint {
+            position: fixed;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            font-size: 1.4rem;
+            font-weight: 600;
+            animation: bounce 2s infinite;
+            z-index: 20;
+            text-shadow: 0 3px 6px rgba(0,0,0,0.8);
+            background: rgba(255,107,107,0.9);
+            padding: 15px 30px;
+            border-radius: 50px;
+            backdrop-filter: blur(15px);
+            border: 2px solid rgba(255,255,255,0.5);
+        }
+
+        @media (max-width: 768px) {
+            .languages {
+                grid-template-columns: 1fr 1fr;
+                gap: 1.5rem;
+            }
+            .lang-sorry {
+                padding: 2rem 1.5rem;
+            }
+            .lang-text {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .languages {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hearts" id="hearts"></div>
+    <div class="scroll-hint">👇 SCROLL DOWN - Sorry in 100+ Languages! 👇</div>
+    
+    <!-- MAIN SECTION -->
+    <section class="main-section">
+        <div class="sorry-word" id="mainSorry">I AM SORRY VANIEE</div>
+        
+        <div class="personal-message">
+            <strong style="font-size: 2.5rem; display: block; margin-bottom: 1rem;">😭 I'M REALLY REALLY SORRY 😭</strong>
+            Vaniee my love, I know I messed up BIG TIME! 
+            Please forgive me? You mean the WORLD to me! 💔➡️💝<br><br>
+            <strong>Scroll down to see how SORRY I am in 100+ languages around the world! 🌍</strong>
+        </div>
+    </section>
+
+    <!-- LANGUAGES SECTION -->
+    <section class="scroll-section">
+        <h2 class="section-title">SORRY in 100+ Languages 🌍💔</h2>
+        <div class="languages" id="languages">
+            <!-- 100+ languages loaded by JavaScript -->
+        </div>
+    </section>
+
+    <script>
+        // COMPLETE 100+ Sorry translations
+        const sorryTranslations = [
+            { lang: "English", text: "Sorry" },
+            { lang: "Spanish", text: "Lo siento" },
+            { lang: "French", text: "Désolé" },
+            { lang: "German", text: "Entschuldigung" },
+            { lang: "Italian", text: "Mi dispiace" },
+            { lang: "Portuguese", text: "Desculpa" },
+            { lang: "Dutch", text: "Sorry" },
+            { lang: "Russian", text: "Извините" },
+            { lang: "Arabic", text: "عذراً" },
+            { lang: "Hindi", text: "माफ़ कीजिए" },
+            { lang: "Mandarin", text: "对不起" },
+            { lang: "Japanese", text: "ごめんなさい" },
+            { lang: "Korean", text: "미안해" },
+            { lang: "Turkish", text: "Özür dilerim" },
+            { lang: "Polish", text: "Przepraszam" },
+            { lang: "Swedish", text: "Förlåt" },
+            { lang: "Greek", text: "Συγγνώμη" },
+            { lang: "Hebrew", text: "סליחה" },
+            { lang: "Thai", text: "ขอโทษ" },
+            { lang: "Vietnamese", text: "Xin lỗi" },
+            { lang: "Indonesian", text: "Maaf" },
+            { lang: "Filipino", text: "Pasensya" },
+            { lang: "Bengali", text: "দুঃখিত" },
+            { lang: "Punjabi", text: "ਮਾਫ਼ ਕਰੋ" },
+            { lang: "Tamil", text: "மன்னிக்கவும்" },
+            { lang: "Telugu", text: "క్షమించండి" },
+            { lang: "Urdu", text: "معذرت" },
+            { lang: "Persian", text: "متاسفم" },
+            { lang: "Swahili", text: "Samahani" },
+            { lang: "Zulu", text: "Uxolo" },
+            { lang: "Afrikaans", text: "Jammer" },
+            { lang: "Danish", text: "Undskyld" },
+            { lang: "Norwegian", text: "Beklager" },
+            { lang: "Finnish", text: "Anteeksi" },
+            { lang: "Czech", text: "Promiňte" },
+            { lang: "Hungarian", text: "Elnézést" },
+            { lang: "Romanian", text: "Îmi pare rău" },
+            { lang: "Bulgarian", text: "Съжалявам" },
+            { lang: "Ukrainian", text: "Вибачте" },
+            { lang: "Lithuanian", text: "Atsiprašau" },
+            { lang: "Latvian", text: "Atvainojiet" },
+            { lang: "Estonian", text: "Vabandust" },
+            { lang: "Slovak", text: "Prepáčte" },
+            { lang: "Slovenian", text: "Oprostite" },
+            { lang: "Croatian", text: "Ispričavam se" },
+            { lang: "Serbian", text: "Извињавам се" },
+            { lang: "Bosnian", text: "Izvinjavam se" },
+            { lang: "Albanian", text: "Më fal" },
+            { lang: "Macedonian", text: "Извинете" },
+            { lang: "Welsh", text: "Sori" },
+            { lang: "Irish", text: "Tá brón orm" },
+            { lang: "Scottish Gaelic", text: "Tha mi duilich" },
+            { lang: "Basque", text: "Barkatu" },
+            { lang: "Catalan", text: "Ho sento" },
+            { lang: "Galician", text: "Sentímolo" },
+            { lang: "Breton", text: "Trist eo" },
+            { lang: "Corsican", text: "Scusa" },
+            { lang: "Frisian", text: "Sorry" },
+            { lang: "Luxembourgish", text: "Et do" },
+            { lang: "Maltese", text: "Skuzak" },
+            { lang: "Icelandic", text: "Fyrirgefðu" },
+            { lang: "Maori", text: "Aroha mai" },
+            { lang: "Samoan", text: "Fa'amalo" },
+            { lang: "Hawaiian", text: "Kala mai" },
+            { lang: "Fijian", text: "Vinaka vakalevu" },
+            { lang: "Tongan", text: "Fakamalo" },
+            { lang: "Tahitian",
